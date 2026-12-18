@@ -5,6 +5,8 @@ App Router + TypeScript project. Pages, and the `/api/*` route handlers that
 replace the old Express server, deploy together as **one Vercel project** — no
 separate backend host (Render/AWS), no CORS, one deploy.
 
+**Live site:** https://ellordigital.vercel.app
+
 This folder replaces the old `client/` (Vite) + `server/` (Express) split.
 
 ## Stack
